@@ -30,50 +30,50 @@ type Social = {
 export default function Footer() {
   // 社交图标
   const SocialLinks: Social[] = [
-    {
-      icon: <ChartColumn />,
-      url: 'https://um.baiwumm.com/share/MKEsllEeHKYZJl0Q',
-      label: 'Umami'
-    },
-    {
-      icon: <Mail />,
-      url: `mailto:${pkg.author.email}`,
-      label: '邮箱'
-    },
-    {
-      icon: <ApiIcon />,
-      url: 'https://api.baiwumm.com',
-      label: 'Easy Api'
-    },
-    {
-      icon: <Globe />,
-      url: 'https://dream.baiwumm.com',
-      label: 'Dream Site'
-    },
-    {
-      icon: <IdCard />,
-      url: 'https://portfolio.baiwumm.com',
-      label: '作品集'
-    },
-    {
-      icon: <House />,
-      url: pkg.author.url,
-      label: '博客'
-    }
+    // {
+    //   icon: <ChartColumn />,
+    //   url: 'https://um.baiwumm.com/share/MKEsllEeHKYZJl0Q',
+    //   label: 'Umami'
+    // },
+    // {
+    //   icon: <Mail />,
+    //   url: `mailto:${pkg.author.email}`,
+    //   label: '邮箱'
+    // },
+    // {
+    //   icon: <ApiIcon />,
+    //   url: 'https://api.baiwumm.com',
+    //   label: 'Easy Api'
+    // },
+    // {
+    //   icon: <Globe />,
+    //   url: 'https://dream.baiwumm.com',
+    //   label: 'Dream Site'
+    // },
+    // {
+    //   icon: <IdCard />,
+    //   url: 'https://portfolio.baiwumm.com',
+    //   label: '作品集'
+    // },
+    // {
+    //   icon: <House />,
+    //   url: pkg.author.url,
+    //   label: '博客'
+    // }
   ]
 
   // 备案信息
   const IcpLinks: Social[] = [
-    {
-      image: '/icp.png',
-      url: 'https://beian.miit.gov.cn/#/Integrated/index',
-      label: process.env.NEXT_PUBLIC_ICP!
-    },
-    {
-      image: '/gongan.png',
-      url: 'https://beian.mps.gov.cn/#/query/webSearch',
-      label: process.env.NEXT_PUBLIC_GONGAN!
-    },
+    // {
+    //   image: '/icp.png',
+    //   url: 'https://beian.miit.gov.cn/#/Integrated/index',
+    //   label: process.env.NEXT_PUBLIC_ICP!
+    // },
+    // {
+    //   image: '/gongan.png',
+    //   url: 'https://beian.mps.gov.cn/#/query/webSearch',
+    //   label: process.env.NEXT_PUBLIC_GONGAN!
+    // },
   ]
   return (
     <footer className="flex w-full flex-col" id="footer">
